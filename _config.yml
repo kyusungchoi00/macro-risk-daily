@@ -1,0 +1,27 @@
+title: Macro Risk Daily
+description: >-
+  Daily macro through a risk lens — 금리·환율·변동성·크레딧을 시장리스크와 ALM 관점에서 매일 정리합니다.
+author: Kyusung Choi
+url: "https://kyusungchoi00.github.io"
+baseurl: "/macro-risk-daily"
+timezone: Asia/Seoul
+lang: ko
+
+theme: minima
+plugins:
+  - jekyll-feed
+
+minima:
+  skin: classic
+  social_links:
+    - { platform: github, user_url: "https://github.com/kyusungchoi00" }
+
+permalink: /:year/:month/:day/:title/
+show_excerpts: true
+
+header_pages:
+  - about.md
+
+exclude:
+  - _templates/
+  - README.md
